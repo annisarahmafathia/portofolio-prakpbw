@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio pribadi — Full Stack Developer." />
+  <title>Annisa Rahma Fathia — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">Annisa<em>.</em></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta btn">Hire Me &rarr;</a>
+    <div class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div id="mobile-nav" role="dialog" aria-modal="true">
+    <button id="mobile-close" aria-label="Close menu">&#x2715;</button>
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-bg-line"></div>
+    <div class="hero-float-label">Full Stack Developer &mdash; 2025</div>
+
+    <div class="container">
+      <div class="hero-inner">
+
+        <div class="hero-text">
+          <p class="hero-overline">//halooww, aku mahasiswa informatika yang masih belajarrr</p>
+          <h1 class="hero-name">
+            Annisa 
+            <span class="surname">Rahma Fathia.</span>
+          </h1>
+          <p class="hero-desc">
+            Seorang <strong>Mahasiswa Informatika</strong> semester 4
+            yang masih ingin belajar semua hal baru karena belum menemukan minat
+            dan passion aku sebenarnya.
+          </p>
+        </div>
+
+        <div class="hero-right">
+          <span class="hero-role-tag">
+            // <span id="typewriter"></span><span class="tw-cursor" aria-hidden="true"></span>
+          </span>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num">1<em>+</em></div>
+              <div class="stat-label">belajar coding</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">3<em>+</em></div>
+              <div class="stat-label">Project</div>
+            </div>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">Lihat Project &rarr;</a>
+            <a href="#contact"  class="btn btn-outline">hubungi aku</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- Typewriter cursor style (tiny inline, single-use) -->
+  <style>
+    .tw-cursor {
+      display: inline-block;
+      width: 2px; height: 0.85em;
+      background: currentColor;
+      vertical-align: middle;
+      margin-left: 2px;
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <!-- ABOUT -->
+  <section id="about" class="section-wrap">
+    <div class="container">
+
+      <div class="section-eyebrow">01 &mdash; Who I Am</div>
+      <h2 class="section-title">Tentang Aku</h2>
+
+      <div class="about-grid" style="margin-top:3.5rem;">
+
+        <div class="about-photo-wrap reveal">
+          <div class="photo-frame">
+            <img src="annisa rahma fathia.jpg" alt="annisaa" style="width:100%;height:100%;object-fit:cover;">
+            <span aria-hidden="true" style="font-size:6rem;"></span>
+          </div>
+          <div class="photo-badge">
+          </div>
+        </div>
+
+        <div class="about-body reveal reveal-delay-1">
+          <p>
+            hellowwww, aku <strong>Annisa Rahma Fathia</strong>, mahasiswa yang sedang menempuh
+            pendidikan di Program Studi Informatika. Aku mulai belajar coding
+            sejak semester pertama hingga sekarang dan berharap aku bisa bertemu dengan masa depan impianku
+            lewat jalan yang aku tempuh sekarang.
+          </p>
+          <p>
+            Aku percaya kalau semua yang kita impikan itu akan terwujud kalu kita mau
+            <strong>berusaha, konsisten, dan ga pernah puas</strong>.
+            Selain itu dukungan dari orang sekitar juga menjadi faktor utama untuk kita terus berkembang.
+            
+          </p>
+          <p>
+            Sekarang, aku lagi belajar dan terus mengasah skill yang aku punya supaya
+            bisa terus berkembang, bisa mengaplikasikannya dan bisa berkontribusi di dunia teknologi.
+          </p>
+
+          <div class="about-details">
+            <div class="detail-item">
+              <div class="detail-key">Nama</div>
+              <div class="detail-val">Annisa Rahma Fathia</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-key">Program Studi</div>
+              <div class="detail-val">Informatika</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-key">Universitas</div>
+              <div class="detail-val">Universitas Syiah Kuala</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-key">Status</div>
+              <div class="detail-val">Mahasiswa</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-key">Email</div>
+              <div class="detail-val">annisarahmafathia63@email.com</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-key">cita cita</div>
+              <div class="detail-val">your future <strong>SOFTWARE ENGINEER</strong> right here😛</div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary" style="margin-top:1rem;">
+            hubungi aku &rarr;
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section-wrap">
+    <div class="container">
+      <div class="skills-layout">
+
+        <!-- Left -->
+        <div class="reveal">
+          <div class="section-eyebrow">02 &mdash; What I Use</div>
+          <h2 class="section-title">Tech Stack<br />&amp; Skills</h2>
+          <p>
+            Masih belajar dan terus belajar, mencoba hal baru dan terus berusaha
+            menambah pengalaman baru di dunia IT.
+          </p>
+
+          <div class="skills-marquee-wrap" style="margin-top:2rem;">
+            <div class="skills-marquee">
+              <span class="marquee-tag">HTML</span>
+              <span class="marquee-tag">CSS</span>
+              <span class="marquee-tag">JavaScript</span>
+              <span class="marquee-tag">PHP</span>
+              <span class="marquee-tag">C#</span>
+              <span class="marquee-tag">Java</span>
+              <span class="marquee-tag">Python</span>
+              <span class="marquee-tag">MySQL</span>
+              <span class="marquee-tag">Git &amp; GitHub</span>
+              <span class="marquee-tag">Docker</span>
+              <span class="marquee-tag">Figma</span>
+              <span class="marquee-tag">VS Code</span>
+              <span class="marquee-tag">REST API</span>
+            </div>
+          </div>
+
+          <div class="prof-row">
+            <span class="prof-name">Python</span>
+            <div class="prof-track">
+              <div class="prof-fill" data-pct="7"></div>
+            </div>
+            <span class="prof-pct">70%</span>
+          </div>
+
+          <div class="prof-row">
+            <span class="prof-name">HTML</span>
+            <div class="prof-track">
+              <div class="prof-fill" data-pct="8"></div>
+            </div>
+            <span class="prof-pct">80%</span>
+          </div>
+
+          <div class="prof-row">
+            <span class="prof-name">Figma</span>
+            <div class="prof-track">
+              <div class="prof-fill" data-pct="7"></div>
+            </div>
+            <span class="prof-pct">75%</span>
+          </div>
+
+          <div class="prof-row">
+            <span class="prof-name">Java</span>
+            <div class="prof-track">
+              <div class="prof-fill" data-pct="5"></div>
+            </div>
+            <span class="prof-pct">50%</span>
+          </div>
+
+          <div class="prof-row">
+            <span class="prof-name">Database</span>
+            <div class="prof-track">
+              <div class="prof-fill" data-pct="7"></div>
+            </div>
+            <span class="prof-pct">76%</span>
+          </div>
+       </div>
+
+        <!-- Right: skill cards -->
+        <div class="skill-cards reveal reveal-delay-2">
+
+          <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <div>
+              <div class="skill-card-name">Frontend</div>
+              <div class="skill-card-tags">
+                <span class="skill-chip">HTML</span>
+                <span class="skill-chip">CSS</span>
+                <span class="skill-chip">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <div>
+              <div class="skill-card-name">Backend</div>
+              <div class="skill-card-tags">
+                <span class="skill-chip">Python</span>
+                <span class="skill-chip">PHP</span>
+                <span class="skill-chip">Java</span>               
+                <span class="skill-chip">REST API</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🗄️</div>
+            <div>
+              <div class="skill-card-name">Database</div>
+              <div class="skill-card-tags">
+                <span class="skill-chip">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🛠️</div>
+            <div>
+              <div class="skill-card-name">Tools &amp; Lainnya</div>
+              <div class="skill-card-tags">
+                <span class="skill-chip">Git &amp; GitHub</span>
+                <span class="skill-chip">Docker</span>
+                <span class="skill-chip">Figma</span>
+                <span class="skill-chip">VS Code</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section-wrap">
+    <div class="container">
+
+      <div class="projects-header">
+        <div>
+          <div class="section-eyebrow">03 &mdash; What I Built</div>
+          <h2 class="section-title">Projects</h2>
+        </div>
+        <a href="https://github.com/annisarahmafathia" target="_blank" rel="noopener" class="see-all">
+          GitHub
+        </a>
+      </div>
+
+      <!-- Featured -->
+      <div class="project-featured reveal">
+        <div class="project-preview">
+          <span class="preview-label">Project 1</span>
+          <img src="washup.png" alt="WASH-UP Laundry" class="preview-img">
+        </div>
+        <div class="project-body">
+          <div class="project-type">Full Stack &middot; Web App</div>
+          <h3 class="project-title">WASH-UP Laundry</h3>
+          <p class="project-desc">
+            Sistem Informasi berbasis web yang membantu pemilik laundry
+            dalam mendata pelanggan dan cucian, serta membantu pelanggan
+            untuk melihat detail cucian dan status cucian secara real time
+            secara online.
+          </p>
+          <div class="project-stack">
+            <span class="stack-chip">PHP</span>
+            <span class="stack-chip">JavaScript</span>
+            <span class="stack-chip">CSS</span>
+            <span class="stack-chip">MySQL</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Featured -->
+      <div class="project-featured reveal">
+        <div class="project-preview">
+          <span class="preview-label">Project 2</span>
+          <img src="AcehTalk.png" alt="Aceh Talk" class="preview-img">
+        </div>
+        <div class="project-body">
+          <div class="project-type">Design &middot; Mobile App</div>
+          <h3 class="project-title">Aceh Talk</h3>
+          <p class="project-desc">
+            Tampilan UI & UX aplikasi belajar bahasa Aceh, dibuat untuk
+            memudahkan pengguna yang ingin belajar bahasa Aceh dan dilengkapi
+            dengan banyak fitur menarik
+          </p>
+          <div class="project-stack">
+            <span class="stack-chip">Figma</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Featured -->
+      <div class="project-featured reveal">
+        <div class="project-preview">
+          <span class="preview-label">Project 3</span>
+          <img src="samsat.png" alt="SAMSAT" class="preview-img">
+        </div>
+        <div class="project-body">
+          <div class="project-type">Design &middot; Mobile App</div>
+          <h3 class="project-title">SAMSAT</h3>
+          <p class="project-desc">
+            Tampilan UI & UX aplikasi SAMSAT untuk memudahkan masyarkat dalam
+            membayar pajak kendaraan secara online.
+          </p>
+          <div class="project-stack">
+            <span class="stack-chip">FIGMA</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Featured -->
+      <div class="project-featured reveal">
+        <div class="project-preview">
+          <span class="preview-label">Project 4</span>
+          <img src="calculatorkita.png" alt="calculatorkita" class="preview-img">
+        </div>
+        <div class="project-body">
+          <div class="project-type">Full Stack &middot; Web App</div>
+          <h3 class="project-title">CalculatorKita</h3>
+          <p class="project-desc">
+           Kalkulator interaktif berbasis web yang memiliki 3 mode yaitu, Dasar,
+           Standar, dan Lengkap
+          </p>
+          <div class="project-stack">
+            <span class="stack-chip">HTML</span>
+            <span class="stack-chip">JavaScript</span>
+            <span class="stack-chip">CSS</span>
+          </div>
+        </div>
+      </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-wrap">
+    <div class="container">
+
+      <div class="section-eyebrow">04 &mdash; Get In Touch</div>
+      <h2 class="section-title">Hubungi Aku Disinii!!</h2>
+
+      <div class="contact-grid">
+
+        <div class="reveal">
+          <p>
+            Punya project menarik? Butuh developer untuk tim kamu? Atau ingin
+            ngobrol soal teknologi? Jangan ragu menghubungi saya &mdash;
+            inbox saya selalu terbuka!
+          </p>
+
+          <div class="social-list">
+            <a href="https://wa.me/6282284445350" class="social-item">
+              <div class="social-icon-wrap">📩</div>
+              <div class="social-info">
+                <div class="soc-platform">WhatsApp</div>
+                <div class="soc-handle">082284445350</div>
+              </div>
+              <span class="social-arrow">&rarr;</span>
+            </a>
+
+            <a href="https://github.com/annisarahmafathia" target="_blank" rel="noopener" class="social-item">
+              <div class="social-icon-wrap">&#x1F419;</div>
+              <div class="social-info">
+                <div class="soc-platform">GitHub</div>
+                <div class="soc-handle">github.com/annisarahmafathia</div>
+              </div>
+              <span class="social-arrow">&rarr;</span>
+            </a>
+
+            <a href="https://linkedin.com/in/annisa-rahma-fathia" target="_blank" rel="noopener" class="social-item">
+              <div class="social-icon-wrap">&#x1F4BC;</div>
+              <div class="social-info">
+                <div class="soc-platform">LinkedIn</div>
+                <div class="soc-handle">linkedin.com/in/annisarahmafathia</div>
+              </div>
+              <span class="social-arrow">&rarr;</span>
+            </a>
+
+            <a href="https://instagram.com/annisarahmafathia" target="_blank" rel="noopener" class="social-item">
+              <div class="social-icon-wrap">&#x1F4F8;</div>
+              <div class="social-info">
+                <div class="soc-platform">Instagram</div>
+                <div class="soc-handle">@annisarahmafathia</div>
+              </div>
+              <span class="social-arrow">&rarr;</span>
+            </a>
+
+              <a href="https://www.tiktok.com/@tictactouu?_r=1&_t=ZS-956MT1w3U3x" target="_blank" rel="noopener" class="social-item">
+              <div class="social-icon-wrap">🎵</div>
+              <div class="social-info">
+                <div class="soc-platform">TikTok</div>
+                <div class="soc-handle">@tictactouu</div>
+              </div>
+              <span class="social-arrow">&rarr;</span>
+            </a>
+
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <form id="contact-form" class="contact-form" novalidate>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Nama *</label>
+                <input type="text" id="f-name" name="name" placeholder="isi nama kamu..." required />
+              </div>
+              <div class="field">
+                <label for="f-email">Email *</label>
+                <input type="email" id="f-email" name="email" placeholder="email@kamu.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Subjek</label>
+              <input type="text" id="f-subject" name="subject" placeholder="tentang apa.." />
+            </div>
+
+            <div class="field">
+              <label for="f-message">Pesan *</label>
+              <textarea id="f-message" name="message" placeholder="tulis pesannya di sini yahh..." required></textarea>
+            </div>
+
+            <div id="form-status" role="status"></div>
+
+            <button type="submit" id="form-btn" class="btn btn-primary">
+              Kirim Pesan &rarr;
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-copy">
+      &copy; 2026 <a href="#home">Annisaa</a> &mdash; Dibuat dengan &#x2665; menggunakan HTML, CSS &amp; JavaScript
+    </p>
+    <ul class="footer-nav">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <p class="footer-copy">
+      DUKUNG AKU TERUS YAHHHH!!!!!
+    </p>
+  </footer>
+
+  <!-- Main Script -->
+  <script src="main.js"></script>
+</body>
+</html>
